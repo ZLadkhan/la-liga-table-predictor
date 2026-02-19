@@ -21,9 +21,8 @@ This application analyzes multiple seasons of match results to predict future le
 - pip package manager
 
 ### Installation
-
-Install required packages:
 ```bash
+# Install required packages
 pip install -r requirements.txt
 ```
 
@@ -91,7 +90,9 @@ StandardScaler → Random Forest Classifier
 
 The model uses seven statistical features per team:
 - Total points
-- Wins, draws, losses
+- Wins
+- Draws
+- Losses
 - Goals scored (for)
 - Goals conceded (against)
 - Goal difference
@@ -110,10 +111,9 @@ This approach provides more nuanced predictions and captures uncertainty.
 Teams without previous season data (newly promoted) receive imputed features based on the average statistics of the three lowest-performing teams from the prior season.
 
 **Limitations of this approach:**
-
 This is a pragmatic solution given the constraints of the dataset, but it has known limitations:
 - Assumes promoted teams perform similarly to relegated teams (not always true)
-- Does not account for second-division performance data
+- Doesn't account for second-division performance data
 - Ignores transfer activity or managerial changes
 
 **Potential improvements:**
@@ -169,4 +169,4 @@ This project is available for educational and personal use.
 
 ## Contact
 
-Questions or suggestions? Open an issue on GitHub.
+Questions or suggestions? Open an issue on GitHub. This was my first project so I am sure some improvements can be made!
